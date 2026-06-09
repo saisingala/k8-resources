@@ -1,0 +1,9 @@
+apiVersion: v1 #which kubernetes API version to use
+kind: Namespace # kubernetes resource type like pod,deployment,service
+metadata:  #resource information
+  name: expense
+  labels:   #used for identification
+    project: expense
+    environment: dev
+
+# namespace is a logical partion or virtual cluster inside a kubernetes cluster that helps to organize and isolate resources,avoid naming conflicts

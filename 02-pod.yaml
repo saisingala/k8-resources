@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata: 
+  name: nginx
+spec:
+  containers:
+  # docker run -d --name nginx nginx
+  - name: nginx
+    image: nginx:stable-perl
+     
+# pod is the smalllest deployable unit in kubernetes.
+#kubernetes does not directly manage containers.
+# it manages pods, and pods contain one or more containers
+# pods enable kubernetes features such as scheduling,scaling, load balancing,self healing and resource management.
+
